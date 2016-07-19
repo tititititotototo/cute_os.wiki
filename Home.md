@@ -3,7 +3,6 @@ Welcome to the cute_os wiki!
 cute_os : 2016 OsProject 2nd project
 
 Memory Map  
-
 PADDR
 
 0x40010000 First Load Addr (Load cute-boot.bin)
