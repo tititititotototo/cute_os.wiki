@@ -2,7 +2,8 @@ Welcome to the cute_os wiki!
 
 cute_os : 2016 OsProject 2nd project
 
-Memory Map
+Memory Map  
+
 PADDR
 
 0x40010000 First Load Addr (Load cute-boot.bin)
@@ -10,7 +11,8 @@ PADDR
 
 VADDR
 
-0x0        ~ 0xFFFFF    CuteOS Kernel (When Kmain Start)
+0x0        ~ 0xFFFFF    CuteOS Kernel (When Kmain Start)  
+
 0x100000   ~ 0x1FFFFF   Task1 
 0x200000   ~ 0x2FFFFF   Task2 
 0x300000   ~ 0x3FFFFF   ...... 
