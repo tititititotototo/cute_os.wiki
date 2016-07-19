@@ -13,7 +13,8 @@ VADDR
 0x100000   ~ 0x1FFFFF   Task1   
 0x200000   ~ 0x2FFFFF   Task2   
 0x300000   ~ 0x3FFFFF   ......   
-0x40100000 ~ 0x401FFFFF CuteOS Kernel Region(for When PA -> VA) 0xF0000000 ~ 0xFFFFFFFF SFR Region  
+0x40100000 ~ 0x401FFFFF CuteOS Kernel Region(for When PA -> VA)   
+0xF0000000 ~ 0xFFFFFFFF SFR Region    
 
 StackPoint(VADDR)  
   
